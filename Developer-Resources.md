@@ -16,7 +16,7 @@
 
 | Tag | Description |
 |-----|-------------|
-| `@javascript` | Tests requiring JS execution in browser (uses Selenium/headless browser) |
+| `@javascript` | Tests requiring JS execution in browser (uses Selenium/headless browser), without the tag, it will run in rack, which is exponentially faster to test |
 | `@a11y` | Accessibility tests using axe-core to verify WCAG compliance |
 | `@skip` | Temporarily skipped tests (known failures) |
 | `@wip` | Work In Progress tests still under development |
@@ -26,8 +26,7 @@
 
 - Use `~` (RSpec) or `not` (Cucumber) to exclude tags
 - Combine tags in Cucumber with `and`/`or`: `--tags '@javascript and not @skip'`
-- Run accessibility tests separately (slower, may need special setup)
-- CI environments need special config for JS-dependent tests
+- Run accessibility tests separately (slower)
 
 
 ## Conventions
