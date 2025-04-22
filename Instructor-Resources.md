@@ -1,6 +1,6 @@
 ## Importing a Course
 
-## Course Assignment 
+## Course Assignments
 ### Syncing Assignments
 ### Enabling Assignments
 
