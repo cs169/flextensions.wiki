@@ -1,6 +1,3 @@
-# Instructor Resources Page for Flextensions
-
-
 ## Importing a Course
 
 ## Course Assignment 
