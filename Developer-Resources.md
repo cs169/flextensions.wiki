@@ -33,8 +33,8 @@ git push golden main
 
 
 
-
-## Test Commands
+## Testing
+### Test Commands
 
 | Test Type | Command |
 |-----------|---------|
@@ -48,7 +48,7 @@ git push golden main
 | Auto-fix Lint Issues | `bundle exec rubocop -A` |
 | Validate Swagger API | `npx @redocly/cli lint app/assets/swagger/swagger.json --extends=minimal` |
 
-## Test Tags
+### Test Tags
 
 | Tag | Description |
 |-----|-------------|
@@ -58,14 +58,14 @@ git push golden main
 | `@wip` | Work In Progress tests still under development |
 
 
-## Tips
+### Tips
 
 - Use `~` (RSpec) or `not` (Cucumber) to exclude tags
 - Combine tags in Cucumber with `and`/`or`: `--tags '@javascript and not @skip'`
 - Run accessibility tests separately (slower)
 
 
-## Conventions
+### Conventions
 
 ### 1. Testing convention css selector - 
 ```<a class="nav-link testid-username" href="#"> Tashrique </a>``` 
