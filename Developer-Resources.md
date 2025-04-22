@@ -1,5 +1,5 @@
 
-## Deployment Testing in-class (Yaman and Tash) - Apr 21, 2025
+## Standing Up the Application
 
 1. Setup the following ENV variables in heroku
 ```
