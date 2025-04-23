@@ -1,4 +1,76 @@
+# Standing Up the Application
+This guide walks you through setting up the Flextensions app on your local machine or on your Heroku server and preparing it for development and deployment.
+## Set Up in Your Local Environment
 
+## Clone the Repository
+
+```
+git clone git@github.com:cs169/flextensions.git
+cd flextensions
+```
+---
+## Set Up Ruby Environment
+
+Make sure you are using Ruby 3.3.0:
+
+```
+rvm use 3.3.0
+```
+**_If the above command errors because `rvm 3.3.0` is not installed_**, then install it instead:
+```
+rvm install 3.3.0
+```
+
+Then install dependencies:
+
+```
+bundle install --without production
+```
+
+## Environment Variables
+- Create a new file named .env under the root directory of Flextensions app.
+
+- Setup the following ENV variables in your .env file:
+```
+DB_PORT (default: 5432)
+DB_USER (default: postgres)
+DB_PASSWORD (default: password)
+DB_NAME (default: postgres)
+CANVAS_URL (No default, but if you are using instructure sandbox then it should be set as "https://www.instructure.com/canvas?domain=canvas")
+RAILS_MASTER_KEY (Elaborated more in later sections)
+CANVAS_CLIENT_ID (Ask the instructor for this. Used for authentication token request)
+APP_KEY (Ask the instructor for this. Used for authentication token request)
+CANVAS_REDIRECT_URI (URL to the app itself. If you are standing up the app locally then it should be "http://localhost:3000")
+```
+
+- If you plan to run authentication Cucumber tests, add:
+
+```
+CANVAS_TEST_USERNAME="your bcourses sandbox username"
+CANVAS_TEST_PASSWORD="your bcourses sandbox password"
+CANVAS_TEST_NAME="your beautiful name"
+```
+## Install PostgreSQL
+
+### On macOS:
+
+```bash
+brew install postgresql
+brew services start postgresql@14
+/opt/homebrew/opt/postgresql@14/bin/postgres -D /opt/homebrew/var/postgresql@14
+```
+
+### Create PostgreSQL User
+
+```bash
+psql postgres
+
+# In the PostgreSQL CLI:
+CREATE USER flextensions WITH PASSWORD 'C5627872cd1e8e99312ecb9ec35C8538';
+ALTER USER flextensions WITH SUPERUSER;
+\q  # To exit
+```
+---
 ## Standing Up the Application
 
 1. Setup the following ENV variables in heroku
