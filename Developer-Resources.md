@@ -2,14 +2,14 @@
 This guide walks you through setting up the Flextensions app on your local machine or on your Heroku server and preparing it for development and deployment.
 ## Set Up in Your Local Environment
 
-## Clone the Repository
+### Clone the Repository
 
 ```
 git clone git@github.com:cs169/flextensions.git
 cd flextensions
 ```
 ---
-## Set Up Ruby Environment
+### Set Up Ruby Environment
 
 Make sure you are using Ruby 3.3.0:
 
@@ -26,8 +26,47 @@ Then install dependencies:
 ```
 bundle install --without production
 ```
+### Install PostgreSQL
+Consult README.md if you need help in this step.
+#### On macOS:
 
-## Environment Variables
+```bash
+brew install postgresql
+brew services start postgresql@14
+/opt/homebrew/opt/postgresql@14/bin/postgres -D /opt/homebrew/var/postgresql@14
+```
+#### On Linux / WSL:
+
+```bash
+sudo apt install postgresql
+# Create a postgres user.
+sudo su-postgres #(to get into postgres shell)
+createuser --interactive --pwprompt #(in postgres shell)0
+# Save DB_USER and DB_PASSWORD fields in the .env file.
+#Start postgres if necessary. 
+pg ctlcluster 12 main start 
+#Note: if you are using WSl2 on windows, the command to start postares is 
+sudo seryice posteresal start
+```
+
+#### Example to Create PostgreSQL User on macOS
+
+```bash
+brew install postgresql
+brew services start postgresql@14 # this line starts it as a services
+/opt/homebrew/opt/postgresql@14/bin/postgres -D /opt/homebrew/var/postgresql@14 # this line starts it in terminal 
+
+# To open postgresql cli with the admin user 'psql' (no default password)
+psql postgres
+
+# Create User for the app:
+CREATE USER flextensions WITH PASSWORD 'YOUR_PASSWORD_HERE';
+ALTER USER flextensions WITH SUPERUSER; 
+# To exit:
+\q
+```
+
+### Environment Variables
 - Create a new file named .env under the root directory of Flextensions app.
 
 - Setup the following ENV variables in your .env file:
@@ -45,41 +84,35 @@ CANVAS_REDIRECT_URI (URL to the app itself. If you are standing up the app local
 
 - If you plan to run authentication Cucumber tests, add:
 
-```
+```bash
+# Ask your instructor if you do not have an instructure sandbox account. 
 CANVAS_TEST_USERNAME="your bcourses sandbox username"
 CANVAS_TEST_PASSWORD="your bcourses sandbox password"
 CANVAS_TEST_NAME="your beautiful name"
 ```
-## Install PostgreSQL
-
-### On macOS:
-
-```bash
-brew install postgresql
-brew services start postgresql@14
-/opt/homebrew/opt/postgresql@14/bin/postgres -D /opt/homebrew/var/postgresql@14
+In the root directory of Flextensions app, run
 ```
-
-### Create PostgreSQL User
-
-```bash
-psql postgres
-
-# In the PostgreSQL CLI:
-CREATE USER flextensions WITH PASSWORD 'C5627872cd1e8e99312ecb9ec35C8538';
-ALTER USER flextensions WITH SUPERUSER;
-\q  # To exit
+make env
 ```
+#### RAILS MASTER KEY
+**Flextensions app uses a RAILS_MASTER_KEY to encrypt the database. The master key is not made public for security reasons. Please contact your instructor or check slack messages for the link to our master key setup tutorial.**
+
+### Rails Database
+
+run `rails db:create` and then `rails db:migrate`.
+
+## **You are all done!**
+To start the server locally, run `rails server` . You should be able to land to the login page.
+
 ---
-## Standing Up the Application
+## Standing Up the Application on Heroku
 
-1. Setup the following ENV variables in heroku
-```
+1. Setup the following ENV variables in heroku, with the same values in your local .env file.
+```bash
 APP_KEY
-REDIRECT URI
+CANVAS_REDIRECT_URI #Replace this with the uri to your heroku app.
 CANVAS_CLIENT_ID
 CANVAS_URL
-
 RAILS_MASTER_KEY
 ```
 Redirect uri should have `domain-name/auth/callback`
