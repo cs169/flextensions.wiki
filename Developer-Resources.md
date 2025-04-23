@@ -1,11 +1,11 @@
 # Standing Up the Application
-This guide walks you through setting up the Flextensions app on your local machine or on your Heroku server and preparing it for development and deployment.
+This guide walks you through setting up the Flextensions app on your local machine and on your Heroku server and preparing it for development and deployment.
 ## Set Up in Your Local Environment
 
 ### Clone the Repository
 
 ```
-git clone git@github.com:cs169/flextensions.git
+git clone git@github.com:berkeley-cdss/flextensions.git
 cd flextensions
 ```
 ---
