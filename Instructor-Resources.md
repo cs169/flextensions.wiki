@@ -1,27 +1,29 @@
 ## Importing a Course
-After login to the Flextensions,in course page:
-1. Click "Import courses from canvas"
-2. In the new page,Click the switch button on the left of a canvas course if you want to import it.
-3. Click "Import Selected Cources"
+After login to the Flextensions,in courses page:
+1. Click **Import courses from canvas**.
+2. On the new page,toggle the switch on the left of any Canvas course you'd like to import.
+3. Click **Import Selected Cources** to complete the import.
+  >⚠️ Courses you are enrolled in but cannot set up extensions for will be listed at the 
+  >bottom of the page for reference.
 ## Course Assignments
-In course page,Click on the blue course name links (e.g., CS 161, CS 168) to access the management page for each course.
+On the course page,Click on the blue course name links (e.g., CS 161, CS 168) to access the management page for each course.
 ### Syncing Assignments
-Click "Sync Assginments" to sync all assginments from bcourse
+Click "**Sync Assginments**" to sync all assginments from bcourse
 ### Enabling Assignments
-Click switch button on the right of each assignment to let assignments visible to each student.
-
-
+To make an assignment visible to students for extension requests, toggle the **Enable switch** on the right side of the assignment row.
+  >📝 If the course is still disabled, you will see a warning banner. You must first 
+  >enable the course in Course Settings to allow students access.
 ## Course Extension Requests
-Navigate to **Requests**;
+Navigate to **Requests** tab in the left sidebar to manage or review your extension requests.
 ### Viewing Extension Requests
-Click "View"
+Click **View** next to a request to open the Extension Request Details page.
 ### Editing Extension Requests
-1. Click "view" on the Requests page;
-2. Click "Edit Request" to navigate to the Edit Extension Request page.
+1. Click **View** on the Requests page;
+2. On the Extension Request Details page, click **Edit Request**.
 3. In the Requested Due Date field, enter the new due date or select it from the date picker.
 4. Update the Reason for Extension by editing the text in the corresponding text box.
 5. Review the Number of Days field (calculated automatically based on the new due date).
-6. Click the green Update Request button to save your changes, or click Cancel to discard them.
+6. Click **Update Request** to save your changes, or **Cancel** to discard them.
 ### Approving/Denying Extension Requests
 As an instructor, you can approve or deny extension requests through either of the following methods:
 **Method 1: From the Requests Overview Page**
