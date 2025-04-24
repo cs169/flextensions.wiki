@@ -107,7 +107,6 @@ make env
 
 run `rails db:create` and then `rails db:migrate`.
 
-## **You are all done!**
 To start the server locally, run `rails server` . You should be able to land to the login page.
 
 ---
