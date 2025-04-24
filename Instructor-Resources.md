@@ -47,13 +47,39 @@ To sync the enrollment list with the official course roster:
 The system will fetch the most up-to-date enrollment data and update the list accordingly.
 This feature ensures that any newly added students or instructors are reflected in the course, and any removed users are no longer shown.
 ## Course General Settings
+The Settings tab allows instructors to configure course-wide policies for extension requests, including enabling requests, setting auto-approval conditions, and managing notification preferences.
 ### Auto-approval Settings
-
+Instructors can control how and when extension requests are automatically approved using the following options:
+- **Auto approve within days**  
+  &nbsp;&nbsp;Automatically approves requests made within the specified number of days before the original due date. Leave blank to disable auto-approval.
+  >Note: 
+- **Auto approve within days (DSP)**  
+  &nbsp;&nbsp;(For students with a DSP accommodation.) Similar to the setting above, but applied specifically to DSP-tagged students.
+  >Note:
+- **Maximum requests to auto approve**  
+  &nbsp;&nbsp;Sets a per-student limit on how many extension requests can be auto-approved for the course.
+Enter ``0`` to allow unlimited auto-approved requests.
 ## Course Email Settings
+   >Note: This feature is currently under construction and may not be active.
 ### Course Email Setup
 ### Email template Setup
 
 ## Course Extension Request Form
+The **Form** tab allows instructors to customize the extension request form that students will use. You can add clarifying descriptions, request additional documentation, or define your own questions.
 ### Creating Custom Questions
+Instructors may define up to two additional custom questions (labeled Additional Question 1 and Additional Question 2). Each question includes:
+- A **Title** field, which acts as the prompt shown to students.
+- A **Description** field, which provides more context or instructions for the question.
+These fields are optional and allow for flexibility in gathering course-specific information (e.g., "What steps have you already taken to complete the assignment?" or "Have you communicated with your TA?").
 ### Writing Custom Descriptions
+You can also provide a **Custom Description** for the following sections:
+- **Why do you need this extension?**
+- **Additional Documentation**
+The custom descriptions are shown directly on the form and help clarify what kind of response is expected. For example, you may want to include a note like:
+>“Please do not include any personal health or disability related details. If you have >questions, contact the course staff before submitting.”
+This helps ensure students provide appropriate and relevant information while maintaining privacy.
 ### Setting Question Display
+Each section (including the custom questions and additional documentation) can be shown or hidden using the Display dropdown. The available options are:
+- *Hidden*- The section will not appear on the student form.
+- *(Other options like "Required" or "Optional" may be available depending on the implementation.)*
+After configuring your custom questions and visibility settings, click the Update button at the bottom of the page to save your changes.
