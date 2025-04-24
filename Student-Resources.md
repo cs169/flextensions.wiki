@@ -9,9 +9,27 @@ Each row in the table includes a Request button:
 Clicking on an assignment name button will guide you to the corresponding bcourse page.
 ## Course Extension Requests
 ### View Request Details
+To view the details of an extension request:
+1. Go to the **Requests** tab from the left-hand sidebar.
+2. You will see a table listing all your submitted requests for the course.
+3. Each row shows the following information:
+- **Assignment name**
+
+- **Requested At**: when the request was submitted
+
+- **Original Due Date** and Requested Due Date
+
+- **# of Days**: the number of additional days requested
+
+- **Status**: the current state of the request (🔵Pending, 🟢Approved, or 🔴Rejected)
+4. Click the **View** button under the **Actions** column to see the full details of the request.
 ### Update Request Details
-If your extension request is still pending, you can click Edit to change the requested due date or the reason for the extension.
-Once the request is approved or rejected, editing may no longer be available.
+On **Extension Request Details** page:
+- If your extension request is still 🔵pending, you will see three buttons:
+  - **Edit Request** - Click to modify the requested due date or the reason for the extension.
+  - **Cancel Request** – Click to withdraw your pending request entirely.
+  - **Back** – Return to the request list without making changes.
+- Once a request has been approved 🟢 or rejected 🔴, the Edit Request and Cancel Request buttons may no longer be available.
 ### Make Extension Request
 To submit a new extension request:
 
@@ -27,4 +45,4 @@ To submit a new extension request:
 
 6. Click Submit Request to complete the process.
 
-🔵 Note: If an assignment is not listed, it means you've already submitted a request for it. Visit the Requests tab to view or edit it.
+  >🔵 Note: If an assignment is not listed, it means you've already submitted a request for it. Visit the Requests tab to view or edit it.
