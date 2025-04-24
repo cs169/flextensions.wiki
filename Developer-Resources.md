@@ -185,4 +185,13 @@ Notice the ```testid-username```We will be using this style in **class** to grab
 
 Please don't remove any class that starts with ```testid-```
 
+## Notes
+There are now two separate instances of Canvas, each with it's own triad of prod/test/beta environments:
+1. [bcourses.berkeley.edu](bcourses.berkeley.edu)
+2. [ucberkeleysandbox.instructure.com](ucberkeleysandbox.instructure.com)
+
+We recommend developing in this order:
+1. [ucberkeleysandbox.instructure.com](ucberkeleysandbox.instructure.com) (no risk) - this is the one for which this repo currently has oauth2 keys (secrets)
+2. [bcourses.test.instructure.com](bcourses.test.instructure.com) (no risk of impacting courses, but contains real data)
+3. [bcourses.berkeley.edu](bcourses.berkeley.edu)
 
