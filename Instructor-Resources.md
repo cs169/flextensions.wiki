@@ -83,4 +83,4 @@ Each section (including the custom questions and additional documentation) can b
 - *Hidden*- The section will not appear on the student form.
 - *(Other options like "Required" or "Optional" may be available depending on the implementation.)*  
 
-After configuring your custom questions and visibility settings, click the Update button at the bottom of the page to save your changes.
+After configuring your custom questions and visibility settings, click the **Update** button at the bottom of the page to save your changes.
