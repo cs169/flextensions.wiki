@@ -12,7 +12,7 @@ Click "**Sync Assginments**" to sync all assginments from bcourse
 ### Enabling Assignments
 To make an assignment visible to students for extension requests, toggle the **Enable switch** on the right side of the assignment row.
   >📝 If the course is still disabled, you will see a warning banner. You must first 
-  >enable the course in Course Settings to allow students access.
+  >enable the course in **Course Settings** to allow students access.
 ## Course Extension Requests
 Navigate to **Requests** tab in the left sidebar to manage or review your extension requests.
 ### Viewing Extension Requests
