@@ -21,7 +21,10 @@ To view the details of an extension request:
 
 - **# of Days**: the number of additional days requested
 
-- **Status**: the current state of the request (🔵Pending, 🟢Approved, or 🔴Rejected)
+- **Status**: the current state of the request 
+  - 🔵Pending
+  - 🟢Approved
+  - 🔴Rejected
 4. Click the **View** button under the **Actions** column to see the full details of the request.
 ### Update Request Details
 On **Extension Request Details** page:
