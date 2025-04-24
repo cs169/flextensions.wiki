@@ -50,23 +50,6 @@ pg ctlcluster 12 main start
 sudo seryice posteresal start
 ```
 
-#### Example to Create PostgreSQL User on macOS
-
-```bash
-brew install postgresql
-brew services start postgresql@14 # this line starts it as a services
-/opt/homebrew/opt/postgresql@14/bin/postgres -D /opt/homebrew/var/postgresql@14 # this line starts it in terminal 
-
-# To open postgresql cli with the admin user 'psql' (no default password)
-psql postgres
-
-# Create User for the app:
-CREATE USER flextensions WITH PASSWORD 'YOUR_PASSWORD_HERE';
-ALTER USER flextensions WITH SUPERUSER; 
-# To exit:
-\q
-```
-
 ### Environment Variables
 - Create a new file named .env under the root directory of Flextensions app.
 - Get client secrets from your Instructure sandbox account. Flextensions uses bcourses (Canvas) third-party authentication. For developers, you need a sandbox admin account to generate client ID and secrets for your app when using Canvas authentication APIs. 
