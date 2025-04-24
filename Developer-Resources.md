@@ -1,5 +1,6 @@
 # Standing Up the Application
 This guide walks you through setting up the Flextensions app on your local machine and on your Heroku server and preparing it for development and deployment.
+
 ## Set Up in Your Local Environment
 
 ### Clone the Repository
@@ -68,7 +69,12 @@ ALTER USER flextensions WITH SUPERUSER;
 
 ### Environment Variables
 - Create a new file named .env under the root directory of Flextensions app.
-
+- Get client secrets from your Instructure sandbox account. Flextensions uses bcourses (Canvas) third-party authentication. For developers, you need a sandbox admin account to generate client ID and secrets for your app when using Canvas authentication APIs. 
+1. Log into your sandbox admin account. Contact your instructor if you do not have one.
+2. Click `admin` on the sidebar on the left, then Click `UC Berkeley Sandbox`
+3. Go to the `Developer Keys` section on the left sidebar, add an API key.
+4. Fill in each field with your own information. `Redirect_URI` should be the same as your `CANVAS_REDIRECT_URI` in `.env` (See the code block below)
+5. For your environment variables, the `CANVAS_CLIENT_ID` should be something like `2653xxxxxxxxx`; the `APP_KEY` should be the secret corresponding to it. 
 - Setup the following ENV variables in your .env file:
 ```
 DB_PORT (default: 5432)
