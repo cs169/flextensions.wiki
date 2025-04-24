@@ -29,18 +29,18 @@ To view the details of an extension request:
 1. Go to the **Requests** tab from the left-hand sidebar.
 2. You will see a table listing all your submitted requests for the course.
 3. Each row shows the following information:
-- **Assignment name**
+  - **Assignment name**
 
-- **Requested At**: when the request was submitted
+  - **Requested At**: when the request was submitted
 
-- **Original Due Date** and Requested Due Date
+  - **Original Due Date** and Requested Due Date
 
-- **# of Days**: the number of additional days requested
+  - **# of Days**: the number of additional days requested
 
-- **Status**: the current state of the request 
-  - 🔵Pending
-  - 🟢Approved
-  - 🔴Rejected
+  - **Status**: the current state of the request 
+    - 🔵Pending
+    - 🟢Approved
+    - 🔴Rejected
 4. Click the **View** button under the **Actions** column to see the full details of the request.
 ### Update Request Details
 On **Extension Request Details** page:
