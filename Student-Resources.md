@@ -25,10 +25,14 @@ To submit a new extension request:
 
   >🔵 Note: If an assignment is not listed, it means you've already submitted a request for it. Visit the Requests tab to view or edit it.
 ### View Request Details
-To view the details of an extension request:
-1. Go to the **Requests** tab from the left-hand sidebar.
-2. You will see a table listing all your submitted requests for the course.
-3. Each row shows the following information:
+To view the details of an extension request:  
+
+1. Go to the **Requests** tab from the left-hand sidebar.  
+
+2. You will see a table listing all your submitted requests for the course.  
+
+3. Each row shows the following information:  
+
   - **Assignment name**
 
   - **Requested At**: when the request was submitted
