@@ -81,5 +81,5 @@ This helps ensure students provide appropriate and relevant information while ma
 ### Setting Question Display
 Each section (including the custom questions and additional documentation) can be shown or hidden using the Display dropdown. The available options are:
 - *Hidden*- The section will not appear on the student form.
-- *(Other options like "Required" or "Optional" may be available depending on the implementation.)*
+- *(Other options like "Required" or "Optional" may be available depending on the implementation.)*  
 After configuring your custom questions and visibility settings, click the Update button at the bottom of the page to save your changes.
