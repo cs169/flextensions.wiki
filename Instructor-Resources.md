@@ -11,6 +11,8 @@ After login to the Flextensions,in courses page:
   >bottom of the page for reference.
 ## Course Assignments
 On the course page,Click on the blue course name links (e.g., CS 161, CS 168) to access the management page for each course.
+![image](https://github.com/user-attachments/assets/3b0c10c8-1fdb-4188-a5b8-b1e215eb7efc)
+
 ### Syncing Assignments
 Click "**Sync Assginments**" to sync all assginments from bcourse
 ### Enabling Assignments
