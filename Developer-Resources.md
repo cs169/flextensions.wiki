@@ -71,14 +71,6 @@ APP_KEY (Ask the instructor for this. Used for authentication token request)
 CANVAS_REDIRECT_URI (URL to the app itself. If you are standing up the app locally then it should be "http://localhost:3000")
 ```
 
-- If you plan to run authentication Cucumber tests, add:
-
-```bash
-# Ask your instructor if you do not have an instructure sandbox account. 
-CANVAS_TEST_USERNAME="your bcourses sandbox username"
-CANVAS_TEST_PASSWORD="your bcourses sandbox password"
-CANVAS_TEST_NAME="your beautiful name"
-```
 In the root directory of Flextensions app, run
 ```
 make env
