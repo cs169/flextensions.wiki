@@ -1,9 +1,10 @@
 ## Importing a Course
 After login to the Flextensions,in courses page:
 1. Click **Import courses from canvas**.  
-![image](https://github.com/user-attachments/assets/ea821e4d-cde3-40e3-badb-744874774d46)
+![image](https://github.com/user-attachments/assets/064c49d0-b746-4bc5-86de-805c8dc5b71d)
 
 2. On the new page,toggle the switch on the left of any Canvas course you'd like to import.  
+![image](https://github.com/user-attachments/assets/ea821e4d-cde3-40e3-badb-744874774d46)
 
 3. Click **Import Selected Cources** to complete the import.  
   >⚠️ Courses you are enrolled in but cannot set up extensions for will be listed at the 
