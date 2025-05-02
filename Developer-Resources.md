@@ -11,7 +11,7 @@ cd flextensions
 ```
 ---
 ### Set Up Ruby Environment
-
+#### Linux / WSL (If you are on Windows, please use WSL instead).
 Make sure you are using Ruby 3.3.0:
 
 ```
@@ -21,8 +21,10 @@ rvm use 3.3.0
 ```
 rvm install 3.3.0
 ```
+#### Macs
+Similar to rvm for Linux, use `asdf` instead of `RVM` to make sure you are using the right version of Ruby on Rails（3.3.0). If you are unsure how to do this, please follow Athe ssignment [Cue-to-Cue Dry Run of the Tool-Rich Agile Workflow] on bcourses.
 
-Then install dependencies:
+### Install dependencies:
 
 ```
 bundle install --without production
